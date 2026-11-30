@@ -42,10 +42,10 @@
       "settings": {
         "title": "This Weeks Freshly Prepped Meals",
         "heading_size": "h1",
-        "description": "<h2><em>***CLOSED FOR THANKSGIVING****</em></h2><h2></h2><h3><strong>Next Delivery Day: Sunday December 6th, 2026</strong></h3><h5><em>(Place your Order by Thursday December 3rd by 6:00PM)</em></h5><h5></h5><h5></h5><h2></h2><h4></h4><h4></h4><h3></h3><h3></h3><h3></h3><h3></h3><h3></h3><h4></h4><h4></h4><h4></h4><h4></h4>",
+        "description": "<h3><strong>Next Delivery Day: Sunday December 6th, 2026</strong></h3><h5><em>(Place your Order by Thursday December 3rd by 6:00PM)</em></h5><h5></h5><h5></h5><h2></h2><h4></h4><h4></h4><h3></h3><h3></h3><h3></h3><h3></h3><h3></h3><h4></h4><h4></h4><h4></h4><h4></h4>",
         "show_description": false,
         "description_style": "body",
-        "collection": "november-22-2026-week-before-thanksgiving",
+        "collection": "december-6-2026",
         "products_to_show": 12,
         "columns_desktop": 3,
         "full_width": false,
