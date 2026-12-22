@@ -42,10 +42,10 @@
       "settings": {
         "title": "This Weeks Freshly Prepped Meals",
         "heading_size": "h1",
-        "description": "<h3><strong>Next Delivery Day: Sunday December 20th, 2026</strong></h3><h5><em>(Place your Order by Thursday December 17th by 6:00PM)</em></h5><h5></h5><h5><em>***CLOSED the following week for Christmas****</em></h5><h5></h5><h5></h5><h2></h2><h4></h4><h4></h4><h3></h3><h3></h3><h3></h3><h3></h3><h3></h3><h4></h4><h4></h4><h4></h4><h4></h4>",
+        "description": "<h3><strong>Next Delivery Day: Sunday January3rd, 2027</strong></h3><h5></h5><h5></h5><h5><em>***Kitchen CLOSED this week for Christmas****</em></h5><h5></h5><h2><strong>Purchase Digital Gift Cards</strong></h2><h2></h2><h4></h4><h4></h4><h3></h3><h3></h3><h3></h3><h3></h3><h3></h3><h4></h4><h4></h4><h4></h4><h4></h4>",
         "show_description": false,
         "description_style": "body",
-        "collection": "december-20-2026",
+        "collection": "black-friday",
         "products_to_show": 12,
         "columns_desktop": 3,
         "full_width": false,
