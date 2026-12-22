@@ -59,6 +59,7 @@
         },
         "collapsible-row-1": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Pickup or Delivery",
             "icon": "truck",
@@ -88,6 +89,7 @@
         },
         "914367ea-d26a-42e1-b62d-10f07ce47d77": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Special Request",
             "icon": "heart",
